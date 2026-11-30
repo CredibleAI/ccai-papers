@@ -8,6 +8,7 @@ authors:
   - Jacek Mandziuk
 year: 2026
 stage: preprint
+venue: SSRN
 summary: >
    In this work, we present a comprehensive review of augmentation techniques in CV, including various transformations (perturbing existing data) and synthesis (generating new samples). 
    We propose a well-structured taxonomy that covers both traditional methods and emerging trends. 
