@@ -13,8 +13,8 @@ summary: >
    We propose a well-structured taxonomy that covers both traditional methods and emerging trends. 
    In terms of temporal scope, we aim to cover the most important DA methods for CV, from early applications in 1990 up to the year 2025.
 tags: 
-  - computer vision
-  - data augmentation
+  - computer-vision
+  - data-augmentation
   - survey
 links:
   preprint: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6589362
