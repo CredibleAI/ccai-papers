@@ -1,0 +1,20 @@
+type: article
+title: "Reasoning Capabilities of Large Language Models. Lessons Learned from General Game Playing"
+authors:
+  - Maciej Swiechowski
+  - Adam Zychowski
+  - Jacek Mandziuk
+year: 2026
+venue: Conference on Autonomous Agents and Multiagent Systems (AAMAS)
+stage: under-review
+summary: >
+   The paper studies and introduces a new benchmark for logical reasoning capabilities of LLMs through tasks expressed in the Game Description Language formalism, allowing for precise and verifiable analysis of multistep symbolic reasoning behavior.
+   Beyond reporting instance-level performance, we characterize games using 40 structural features and analyze the correlations between these features and LLM performance. 
+   To systematically isolate the impact of specific complexity factors and rule out the possibility of pre-training memorization, we additionally introduce a framework for the procedural generation of semantically meaningless, parameterizable synthetic relational environments. 
+tags: 
+  - reasoning
+  - large-language-models
+  - general-game-playing
+  - benchmark
+links:
+  code: https://github.com/MaciekArea7/GGP_LLM_Experiment/blob/main/Supplementary%20Material.zip

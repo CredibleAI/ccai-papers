@@ -1,0 +1,14 @@
+type: article
+title: "Exploring Promising Alternatives to Backpropagation for Training Neural Networks"
+authors:
+  - Maciej Swiechowski
+year: 2026
+venue: Polish Conference on Artificial Intelligence (PP-RAI)
+stage: published
+summary: >
+   Despite its empirical success, backpropagation raises fundamental concerns related to credit assignment, biological plausibility, and many other issues, motivating an active search for alternative training paradigms.
+   In this extended abstract paper, we provide an overview and direct empirical comparison of a few alternative training paradigms, such as the Forward-Forward or Contrastive Hebbian Learning methods, which, to the best of our knowledge, represent some of the most promising directions beyond standard backpropagation.
+tags: 
+  - neural-networks
+  - training
+  - back-propagation
