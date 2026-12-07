@@ -25,5 +25,9 @@ tags:
 - riemannian-geometry
 - nlp
 links:
+  paper: https://aclanthology.org/2026.groundlm-1.9/
+  pdf: https://aclanthology.org/2026.groundlm-1.9.pdf
+  doi: https://doi.org/10.18653/2026.groundlm-1.9
   preprint: https://arxiv.org/abs/2607.07047
+  website: https://openreview.net/forum?id=afqK8YeXQ7
 contact: Alexandre Quemy
