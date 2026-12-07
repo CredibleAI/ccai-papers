@@ -1,0 +1,29 @@
+type: article
+title: Riemannian Geometry for Pre-trained Language Model Embeddings
+authors:
+- Szczepan Konior
+- Alexandre Quemy
+- Przemyslaw Klocek
+- Bartlomiej Sobieski
+- Gregoire Cattan
+year: 2026
+venue: GroundLM Workshop @ EMNLP 2026
+stage: published
+summary: >-
+  Asks whether sentence-level classification signal lives in the Riemannian geometry of contextual
+  token embeddings. Per-token pullback metrics are extracted from a learned encoder's analytical
+  Jacobian and aggregated with the Fréchet mean on the manifold of symmetric positive definite
+  matrices (Riemannian Mean Pooling, RMP). RMP outperforms Euclidean mean pooling on CoLA, CREAK and
+  RTE, and correctly stays at chance on FEVER-Symmetric, a benchmark built to remove lexical
+  artifacts. Ablations show that a randomly initialised encoder with Fréchet aggregation already
+  beats Euclidean pooling on two of the three datasets, so the gain comes from the geometric
+  aggregation rather than learned manifold structure. The trained encoder adds signal on CREAK, the
+  most knowledge-heavy dataset.
+tags:
+- language-models
+- representation-geometry
+- riemannian-geometry
+- nlp
+links:
+  preprint: https://arxiv.org/abs/2607.07047
+contact: Alexandre Quemy
