@@ -1,0 +1,27 @@
+type: article
+title: The Depth Flow of Token Representations Is Nonlinear and Does Not Descend Its Own Density
+authors:
+- Alexandre Quemy
+year: 2026
+venue: NeurReps Workshop @ NeurIPS 2026, Proceedings Track (PMLR)
+stage: published
+summary: >-
+  A token's representation is carried through the network layer by layer, and the whole vocabulary
+  carried together forms a flow. We fit this flow's equation of motion as a discrete Langevin model
+  over next-token-conditioned mean trajectories of Pythia-160M and Pythia-410M, and score every
+  predicted step on held-out tokens. The flow is not linear: a quadratic drift beats the linear map
+  at every transition of both models, and at full width an individual state keeps a 17% non-affine
+  part of its step, while mean trajectories look nearly affine (3%). The drift does not descend its
+  own log-density, whatever the diffusion matrix: it descends another potential, and 4 to 45% of the
+  explainable drift circulates. Finally, a token keeps its angular rank and its local-density rank
+  across all thirteen layers, on two corpora and both models.
+tags:
+- mechanistic-interpretability
+- language-models
+- representation-geometry
+- dynamical-systems
+links:
+  paper: https://openreview.net/forum?id=PNnH9ar21o
+  preprint: https://arxiv.org/abs/2608.29706
+  code: https://github.com/hotherio/paper-neurreps-depth-flow
+contact: Alexandre Quemy
