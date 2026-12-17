@@ -2,9 +2,9 @@ type: article
 title: The Dimensional Cost of Context in Language Models
 authors:
 - Alexandre Quemy
-year: 2026
+year: 2027
 venue: ICLR 2027
-stage: under-review
+stage: published
 summary: >-
   Defines the context requirement dimension, the smallest rank of a linear map that preserves the
   model's output distributions within a fixed tolerance. One prediction depends on few directions,
