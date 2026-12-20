@@ -15,11 +15,12 @@ authors:
 - Swapnil Srivastava
 - Evridiki Vasileia Ntagiou
 year: 2026
-venue: arXiv
-stage: preprint
+venue: International Journal of Forecasting
+stage: published
 tags:
 - robustness
 - space
 - time-series
 links:
   preprint: https://arxiv.org/abs/2603.20108
+  paper: https://www.sciencedirect.com/science/article/pii/S0169207026000981
