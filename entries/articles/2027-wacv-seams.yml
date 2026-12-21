@@ -1,0 +1,28 @@
+type: article
+title: 'What Pixels Are Enough? SEAMS: Sufficiency Saliency via MSE-Preservation Soft-Masks'
+authors:
+- Magdalena Trędowicz
+- Łukasz Struski
+- Arkadiusz Lewicki
+- Karolina Pachota
+- Andrzej Grudzień
+- Mateusz Jagła
+- Jacek Tabor
+year: 2027
+venue: WACV 2027
+stage: preprint
+tags:
+- ccai
+- xai
+- computer-vision
+- saliency
+summary: >-
+  SEAMS optimizes a compact soft mask to identify image regions sufficient to
+  preserve a selected output of a frozen model, such as a class probability or
+  token embedding. It constructs the masked inputs from the query image alone.
+  Experiments with vision transformers and ConvNeXt produce object-level,
+  class-conditioned, and token-level explanations and show that different
+  architectures can preserve their outputs using different image regions.
+links:
+  preprint: https://arxiv.org/abs/2607.09164
+  pdf: https://arxiv.org/pdf/2607.09164

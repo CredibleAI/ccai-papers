@@ -1,0 +1,28 @@
+type: article
+title: 'HaarSAE: A Concept Is a Neighbourhood, Not an Atom'
+authors:
+- Andrzej Bedychaj
+- Adam Wróbel
+- Łukasz Struski
+- Marek Śmieja
+- Marcin Kurdziel
+- Jacek Tabor
+year: 2027
+venue: AAAI 2027
+stage: preprint
+tags:
+- ccai
+- mechanistic-interpretability
+- computer-vision
+- sparse-autoencoders
+summary: >-
+  HaarSAE uses a Haar-wavelet regularizer during training to organize sparse
+  autoencoder features into a fixed binary tree whose neighbouring atoms tend to
+  activate together. On ImageNet features from a vision transformer, it retains
+  reconstruction quality comparable to a flat sparse autoencoder. Features grouped
+  by subtree retain nearly all class information, and ablating an active subtree
+  impairs classification more than removing the same number of randomly chosen atoms.
+links:
+  preprint: https://arxiv.org/abs/2612.07792
+  pdf: https://arxiv.org/pdf/2612.07792
+  code: https://github.com/gmum/HaarSAE

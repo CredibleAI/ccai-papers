@@ -1,0 +1,24 @@
+type: article
+title: 'LaPrune: Controllable Differentiable Sparsity at Million Scale'
+authors:
+- Jakub Antczak
+- Joanna Wojciechowicz
+- Łukasz Struski
+- Jacek Tabor
+year: 2027
+venue: AAAI 2027
+stage: preprint
+tags:
+- ccai
+- machine-learning
+- sparsity
+- sparse-autoencoders
+summary: >-
+  LaPrune produces differentiable top-k masks with a fixed budget and independently
+  controlled hardness. It jointly fits the threshold and temperature, making the
+  mask invariant to positive rescaling of the input scores. The paper derives bounds
+  on the fraction of near-zero weights and evaluates the method on synthetic feature
+  selection and sparse autoencoders trained on ResNet-18 activations.
+links:
+  preprint: https://arxiv.org/abs/2608.04057
+  pdf: https://arxiv.org/pdf/2608.04057
