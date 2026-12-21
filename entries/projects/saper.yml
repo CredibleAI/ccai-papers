@@ -1,0 +1,27 @@
+type: project
+title: "LapSum-based explainability of VLMs"
+authors:
+  - Kamil Ksiazek
+  - Michal Wlodarczyk
+  - Piotr Suszynski
+  - Jakub Antczak
+  - Joanna Wojciechowicz
+  - Marcin Jachmann
+  - Adam Wrobel
+  - Jacek Tabor
+  - Przemyslaw Biecek
+year: 2026
+status: active
+summary: >
+  The project relies on explanations of vision foundation models (DINOv2) and large vision-language models (CLIP) using the LapSum Soft Top-K operator, Laplace maps and other techniques.
+  
+  An exploratory analysis with Laplace maps revealed that attention heads fulfill various roles, including horizontal/vertical edge detection, as well as identification of complex semantic shapes.
+  Some of the heads have non-obvious tasks, and we called them router heads. Not all heads are necessary to keep a high-performing model, and their pruning leads to memory and time consumption savings. Therefore, it is possible to use LapSum as the differentiable Top-K operator to select the most important attention heads (and possibly other model parameters like MLP's individual weights).
+
+  Moreover, we want to perform an in-depth analysis of the model behaviour, including further investigation of recent SAPER-based findings in DINOv2, as well as measuring the N-th order interactions between text and visual tokens, possibly beating the FIxLIP baseline.
+  The idea is to train a small transformer with LapSum to find the most important tokens or pairs/triples of tokens. 
+
+  This project is being performed in three branches: continuation of findings in vision models, extreme sparsity of parameters, and identification of interactions between tokens. 
+  Overall, it is realized in cooperation with several people from CCAI (Michal Wlodarczyk, Piotr Suszynski, Marcin Jachmann, Jacek Tabor, Przemyslaw Biecek) and other groups (Adam Wrobel, GMUM; Jakub Antczak and Joanna Wojciechowicz from Wroclaw University of Technology).
+tags: [lapsum, pruning, vision, vlm, explainability, interactions]
+contact: kamil.ksiazek@pw.edu.pl
