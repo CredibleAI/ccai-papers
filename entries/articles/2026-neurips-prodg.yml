@@ -1,0 +1,25 @@
+type: article
+title: 'ProDG: Prototypes for Data-Free Generative Post-Hoc Explainability'
+authors:
+- Piotr Borycki
+- Magdalena Trędowicz
+- Jacek Tabor
+- Łukasz Struski
+- Przemysław Spurek
+year: 2026
+venue: NeurIPS 2026
+stage: preprint
+tags:
+- ccai
+- xai
+- computer-vision
+- generative-models
+summary: >-
+  ProDG synthesizes visual prototypes to explain predictions from a frozen
+  image classifier without accessing the classifier's datasets. It uses a
+  pretrained generator and optimizes prompts to isolate concepts associated
+  with influential classifier channels. The resulting prototypes let readers
+  inspect which concepts contributed to a prediction.
+links:
+  paper: https://openreview.net/forum?id=uX1D8oZXkw
+  preprint: https://arxiv.org/abs/2605.08858
