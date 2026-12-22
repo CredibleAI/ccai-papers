@@ -1,0 +1,25 @@
+type: article
+title: 'LAPLEX: The FFT of Learnable Laplace Kernels'
+authors:
+- Łukasz Struski
+- Hanna Blazhko
+- Piotr Kubaty
+- Jacek Tabor
+year: 2026
+venue: NeurIPS 2026
+stage: preprint
+tags:
+- ccai
+- machine-learning
+- numerical-linear-algebra
+summary: >-
+  LAPLEX defines trainable linear operators through phased Laplace kernels
+  evaluated at learnable coordinates. Its structured matrix-vector products
+  avoid materializing the dense matrix and scale to very large vectors. The
+  paper applies the operators to compact neural projections, classification
+  heads, and covariance estimation on high-dimensional images.
+links:
+  paper: https://openreview.net/forum?id=4uOz0q125G
+  preprint: https://arxiv.org/abs/2605.24584
+  pdf: https://arxiv.org/pdf/2605.24584v3
+  code: https://github.com/gmum/laplex
